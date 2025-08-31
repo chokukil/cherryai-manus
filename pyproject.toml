@@ -1,0 +1,76 @@
+[project]
+name = "cherryai-manus"
+version = "0.1.0"
+description = "AI Automation Framework - Free/Local Version"
+requires-python = ">=3.10"
+dependencies = [
+    # Core Framework
+    "langgraph==0.6.6",
+    "langchain",
+    "langchain-core",
+    "langchain-community",
+    "langchain-experimental==0.3.4",
+    "langchain-openai",  # For local OpenAI-compatible models
+    
+    # Search & Web Scraping (Free alternatives)
+    "duckduckgo-search",  # Free search alternative to Tavily
+    "trafilatura",  # Free web scraping alternative to Jina
+    "playwright==1.52.0",
+    
+    # Data Analysis & Visualization
+    "pandas==2.2.3",
+    "numpy==2.2.5",
+    "matplotlib==3.10.1",
+    "seaborn",  # Advanced statistical visualizations
+    "plotly",  # Interactive charts
+    "scikit-learn",  # Machine learning
+    
+    # Report Generation
+    "weasyprint==65.1",
+    "jinja2",  # Template engine for reports
+    "markdown2",  # Markdown to HTML conversion
+    "reportlab",  # Alternative PDF generation
+    
+    # UI & Monitoring
+    "streamlit==1.45.0",
+    "langfuse==2.60.3",
+    
+    # Utilities
+    "python-dotenv==1.1.0",
+    "termcolor==3.1.0",
+    "pillow==11.2.1",
+    "yfinance==0.2.58",  # Financial data
+    "jq==1.8.0",
+    "bs4==0.0.2",
+    "markdownify==1.1.0",
+    "readabilipy==0.3.0",
+    "socksio==1.0.0",
+    "uvicorn==0.34.2",
+    "sse-starlette==2.3.3",
+    "lovelyplots==1.0.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src", "app", "scripts"]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "pytest-asyncio",
+    "ipykernel",
+    "jupyter",
+    "black",
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]

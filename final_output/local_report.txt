@@ -1,0 +1,50 @@
+
+# Amazon Sales Data Analysis for Marketing Insights
+
+## Executive Summary
+
+This analysis of Amazon sales data reveals key insights about customer behavior, product performance, and sales trends that can inform marketing strategies. The dataset contains 4,238 records with information on orders, products, customers, and transactions.
+
+## Key Findings
+
+### 1. Sales Trends
+- Monthly sales show a pattern with highest revenue in March (3rd month)
+- Peak sales days are Sunday, Thursday, and Saturday
+- Weekend days generally perform better than weekdays
+
+### 2. Variable Relationships
+- Quantity has the strongest positive correlation with Revenue (0.51)
+- Discount has a moderate positive correlation with Revenue (0.21)
+- Price shows a weak negative correlation with Quantity (-0.01)
+
+### 3. Product Categories
+- Clothing, Sports & Outdoors, and Home & Kitchen are top categories
+- Books category also performs well
+- Electronics shows steady performance
+
+### 4. Customer Segments
+- Returning customers are the largest group (1,698)
+- Premium customers show strong purchasing power
+- Wholesale customers generate the highest revenue
+
+### 5. Geographic Distribution
+- South America and Australia have high sales volumes
+- Europe and Asia also contribute significantly
+
+### 6. Payment Methods
+- Cash on Delivery is the most popular payment method (1,089)
+- Credit Card and PayPal are also widely used
+
+## Marketing Recommendations
+
+1. **Optimize Inventory**: Focus on top-performing categories like Clothing and Sports & Outdoors
+2. **Target Returning Customers**: Develop loyalty programs to retain this valuable segment
+3. **Peak Sales Timing**: Schedule promotions for Sunday, Thursday, and Saturday
+4. **Payment Method Optimization**: Continue supporting Cash on Delivery while promoting digital payments
+5. **Seasonal Marketing**: Leverage the March peak with targeted campaigns
+
+## Data Visualization
+
+A comprehensive report with visualizations has been saved as './artifacts/local_report.pdf'. This includes charts showing monthly sales trends, peak sales days, product category distribution, and revenue by customer type.
+
+The analysis provides actionable insights for improving marketing strategies and optimizing business operations based on actual customer purchasing patterns and preferences.

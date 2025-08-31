@@ -1,0 +1,48 @@
+from typing import Literal, Union
+from typing_extensions import TypedDict
+#from langgraph.graph import MessagesState
+
+from src.config import TEAM_MEMBERS
+
+# Define routing options
+OPTIONS = TEAM_MEMBERS + ["FINISH"]
+
+# For Python 3.10 compatibility, we need to specify all options explicitly
+RouterOptions = Union[
+    Literal["researcher"],
+    Literal["coder"],
+    Literal["reporter"],
+    Literal["browser"],
+    Literal["FINISH"]
+]
+
+class Router(TypedDict):
+    """Worker to route to next. If no workers needed, route to FINISH."""
+
+    next: RouterOptions
+    
+class State(TypedDict):
+    """State for the agent system, extends MessagesState with next field."""
+
+    # Constants
+    TEAM_MEMBERS: list[str]
+
+    # Runtime Variables
+    next: str
+    full_plan: str
+    deep_thinking_mode: bool
+    search_before_planning: bool
+    
+    # Messages
+    messages: list[dict]
+    messages_name: str
+    history: list[dict]
+
+    # Results
+    artifacts: list[list]
+    clues: str
+    #Intermediate results
+    
+    # Request
+    request: str
+    report_filename: str  # Dynamic report filename (e.g., "CherryAI_Report.pdf")
